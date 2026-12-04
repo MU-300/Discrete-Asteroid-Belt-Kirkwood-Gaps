@@ -14,7 +14,7 @@
 This whitepaper formulates the discrete structure of the Main Asteroid Belt and the Kirkwood gaps strictly from pure algebraic geometry, without invoking continuous Newtonian perturbation metrics, gravitational constants, or empirical mass parameters. Within the $F_4$ 24-cell orthogonal decomposition ($P_1 + P_2 = 1, \; P_1 P_2 = 0$), the inner terrestrial domain (8-cell stability core) and the outer giant-planet domain (16-cell envelope) meet across a Sun–Jupiter double-barycentric transition boundary. Rather than coalescing into a single planetary body via $A_4$ seed closure, discrete Hurwitz lattice nodes in this boundary zone undergo *boundary apoptosis*: phase-locked principal ideals aligned with low-order rational sub-cycles of the discrete cyclic frame rate $C_{720}$ ($4:1, 3:1, 5:2, 7:3, 2:1$) are expelled into the orthogonal complement $P_2$, leaving behind sharp structural voids (Kirkwood gaps) and fragmented residual clusters in $P_1$.
 
 **日本語：**  
-本白書は、連続的なニュートン摂動計量・重力定数・経験的な質量パラメータを一切用いず、純粋代数幾何学のみからメインベルト小惑星帯およびカークウッドの空隙（Kirkwood gaps）の離散構造を定式化する。$F_4$ 正24胞体の直交分解（$P_1 + P_2 = 1, \; P_1 P_2 = 0$）において、内側の岩石惑星領域（正8胞体安定コア）と外側の巨大惑星領域（正16胞体エンベロープ）は、太陽―木星の二重重心遷移境界を挟んで接する。この境界領域の離散フルヴィッツ格子ノードは $A_4$ 種子閉包による単一惑星への凝縮を起こさず、**境界アポトーシス**へと移行する。すなわち、離散巡回フレームレート $C_{720}$ の低次有理数サブサイクル（$4:1, 3:1, 5:2, 7:3, 2:1$）に位相ロックした単項イデアルが直交補空間 $P_2$ 側へ排出されることで、$P_1$ 側に鋭い構造空隙（カークウッドの空隙）と断片化した残余クラスター（小惑星帯）が形成される。
+本白書は、連続的なニュートン摂動計量・重力定数・経験的な質量パラメータを一切用いず、純粋代数幾何学のみからメインベルト小惑星帯およびカークウッドの空隙（Kirkwood gaps）の離散構造を定式化する。 $F_4$ 正24胞体の直交分解（ $P_1 + P_2 = 1, \; P_1 P_2 = 0$ ）において、内側の岩石惑星領域（正8胞体安定コア）と外側の巨大惑星領域（正16胞体エンベロープ）は、太陽―木星の二重重心遷移境界を挟んで接する。この境界領域の離散フルヴィッツ格子ノードは $A_4$ 種子閉包による単一惑星への凝縮を起こさず、**境界アポトーシス**へと移行する。すなわち、離散巡回フレームレート $C_{720}$ の低次有理数サブサイクル（ $4:1, 3:1, 5:2, 7:3, 2:1$ ）に位相ロックした単項イデアルが直交補空間 $P_2$ 側へ排出されることで、 $P_1$ 側に鋭い構造空隙（カークウッドの空隙）と断片化した残余クラスター（小惑星帯）が形成される。
 
 ---
 
@@ -22,7 +22,7 @@ This whitepaper formulates the discrete structure of the Main Asteroid Belt and 
 
 * **Dimensionless Cyclic Frame Rate ($C_n$):** Continuous orbital period $T$ and semi-major axis $a$ are excluded from the axioms. All orbital states are indexed solely by dimensionless cyclic phase ratios $\nu = p/q$ embedded in the fundamental discrete frame cycle $C_{720}$ ($24 \times 30 = 720$).
 * **Post-Hoc Observational Labels:** Conventional astronomical units (AU) and orbital periods (years) are external observer yardsticks applied post-hoc and play no generative role in the algebraic model.
-* **無次元巡回フレームレート（$C_n$）：** 連続的な公転周期 $T$ や軌道長半径 $a$ は公理から排除される。すべての軌道状態は、基本離散フレーム周期 $C_{720}$（$24 \times 30 = 720$）に埋め込まれた無次元の巡回位相比 $\nu = p/q$ のみによって記述される。
+* **無次元巡回フレームレート（ $C_n$ ）：** 連続的な公転周期 $T$ や軌道長半径 $a$ は公理から排除される。すべての軌道状態は、基本離散フレーム周期 $C_{720}$ （ $24 \times 30 = 720$ ）に埋め込まれた無次元の巡回位相比 $\nu = p/q$ のみによって記述される。
 * **観測スケールの事後性：** 天文単位（AU）や年といった従来の物理単位は外部観測者が事後的に貼り付ける「ものさし」であり、本代数モデルの生成原理には一切関与しない。
 
 ---
@@ -34,8 +34,8 @@ This whitepaper formulates the discrete structure of the Main Asteroid Belt and 
 2. **Failure of $A_4$ Seed Closure:**  
    At the double-barycentric interface between the solar center and the Sun–Jupiter barycenter, opposing $C_n$ phase rotations prevent tetrahedral $A_4$ seed locking. Consequently, lattice nodes remain fragmented as discrete Hurwitz principal-ideal clusters rather than accreting into a single planet.
 
-1. **$F_4$ 正24胞体の直交分離（$P_1 + P_2 = 1$）：**  
-   内側4つの岩石惑星は閉殻的な正8胞体コア（$P_1$）に凝縮し、外側4つの巨大・氷惑星は拡張的な正16胞体エンベロープ（$P_2$）を占有する。
+1. **$F_4$ 正24胞体の直交分離（ $P_1 + P_2 = 1$ ）：**  
+   内側4つの岩石惑星は閉殻的な正8胞体コア（ $P_1$ ）に凝縮し、外側4つの巨大・氷惑星は拡張的な正16胞体エンベロープ（ $P_2$ ）を占有する。
 2. **$A_4$ 種子閉包の不成立：**  
    太陽中心と太陽―木星共通重心が作る二重重心境界では、相反する $C_n$ 位相回転が正四面体 $A_4$ 種子の位相ロックを阻害する。その結果、格子ノードは単一の惑星へ集積せず、離散的なフルヴィッツ単項イデアルの断片クラスターとして残留する。
 
@@ -61,8 +61,8 @@ When a discrete node's cyclic phase ratio $\nu$ locks onto a low-order rational 
 
 * **Top Panel ($P_1$ Retained Clusters):** Discrete Hurwitz lattice occupancy across the $F_4$ transition window $W_{F_4}$, showing sharp structural voids carved at $4:1, 3:1, 5:2, 7:3,$ and $2:1$.
 * **Bottom Panel ($P_2$ Boundary Apoptosis):** Coherent phase-locking expulsion spectrum $P_2 = 1 - P_1$ driven by low-order rational sub-cycles of $C_{720}$.
-* **上段パネル（$P_1$ 残留クラスター）：** $F_4$ 遷移ウィンドウ $W_{F_4}$ における離散フルヴィッツ格子の占有分布。$4:1, 3:1, 5:2, 7:3, 2:1$ の位置に鋭い構造空隙が刻まれる。
-* **下段パネル（$P_2$ 境界アポトーシス）：** $C_{720}$ の低次有理数サブサイクルによって駆動される位相ロック排出スペクトル $P_2 = 1 - P_1$。
+* **上段パネル（ $P_1$ 残留クラスター）：** $F_4$ 遷移ウィンドウ $W_{F_4}$ における離散フルヴィッツ格子の占有分布。 $4:1, 3:1, 5:2, 7:3, 2:1$ の位置に鋭い構造空隙が刻まれる。
+* **下段パネル（ $P_2$ 境界アポトーシス）：** $C_{720}$ の低次有理数サブサイクルによって駆動される位相ロック排出スペクトル $P_2 = 1 - P_1$ 。
 
 ---
 
