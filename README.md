@@ -3,7 +3,8 @@
 
 **Author:** Moriaki Mizuno (MU-300)  
 **License:** CC0 1.0 Universal (Public Domain)  
-**Parent Monograph:** [*Principal Ideal Cosmology*](https://mu-300.github.io/Principal-Ideal-Cosmology-EN/) / [『単項イデアルによる数理モデル宇宙論』](https://mu-300.github.io/Principal-Ideal-Cosmology/)  
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25475467.svg)](https://doi.org/10.5281/zenodo.25475467)
+<br>**Parent Monograph:** [*Principal Ideal Cosmology*](https://mu-300.github.io/Principal-Ideal-Cosmology-EN/) / [『単項イデアルによる数理モデル宇宙論』](https://mu-300.github.io/Principal-Ideal-Cosmology/)  
 **Related Whitepaper:** [`Solar-System-Orthogonal-Projection-Architecture`](https://github.com/MU-300/Solar-System-Orthogonal-Projection-Architecture)
 
 ---
