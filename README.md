@@ -64,7 +64,13 @@ When a discrete node's cyclic phase ratio $\nu$ locks onto a low-order rational 
 * **Bottom Panel ($P_2$ Boundary Apoptosis):** Coherent phase-locking expulsion spectrum $P_2 = 1 - P_1$ driven by low-order rational sub-cycles of $C_{720}$.
 * **上段パネル（ $P_1$ 残留クラスター）：** $F_4$ 遷移ウィンドウ $W_{F_4}$ における離散フルヴィッツ格子の占有分布。 $4:1, 3:1, 5:2, 7:3, 2:1$ の位置に鋭い構造空隙が刻まれる。
 * **下段パネル（ $P_2$ 境界アポトーシス）：** $C_{720}$ の低次有理数サブサイクルによって駆動される位相ロック排出スペクトル $P_2 = 1 - P_1$ 。
+* **Cross-Scale Isomorphism:** Self-similar structural correspondence across distinct physical and informational hierarchies without dimensional rescaling. （階層間同型性：次元の再スケーリングを介さない、異なる物理・情報階層間での自己相似的な構造対応）
 
+> **Note on Simulation Visualization / シミュレーション描画に関する注記:**  
+> * **Top Panel (Blue Bars & Black Line):** While the blue bars (`Retained P1 Principal-Ideal Clusters`) represent a discrete distribution binned on $C_{720}$, the overlaid black curve (`Orthogonal Projection Envelope`) is drawn as a continuous visual guide.  
+> * **Bottom Panel (Red Peaks):** The sharp peaks at `4:1`, `3:1`, `5:2`, `7:3`, and `2:1` are rendered as smooth continuous curves (interpolated profiles) for visual clarity rather than strictly discrete impulses.  
+> * **上段パネル（青い棒グラフ＋黒い線）：** 青い棒（`Retained P1 Principal-Ideal Clusters`）は $C_{720}$ 上の離散分布ですが、その上をなぞる黒い包絡線（`Orthogonal Projection Envelope`）は視覚補助として連続線で重ね書きしています。  
+> * **下段パネル（赤い山と塗りつぶし）：** `4:1`、`3:1`、`5:2`、`7:3`、`2:1` の共鳴ピークは、構造を分かりやすくするため、厳密な離散パルスではなく滑らかな連続曲線として補間描画しています。
 ---
 
 ## License / ライセンス
